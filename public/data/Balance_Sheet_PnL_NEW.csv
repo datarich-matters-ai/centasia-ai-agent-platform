@@ -1,0 +1,673 @@
+﻿Year,ControlAccount,ControlName,AccountCategory,AccountCategory_TH,AccountGroup,AccountGroup_TH,IsTotal,IsSubtotal,FromAccount,ToAccount,TotalAmount,Amount_Abs,SignNote
+2011,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,-1579.25,1579.25,Positive = Debit balance; Negative = Credit balance
+2012,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,-3457.75,3457.75,Positive = Debit balance; Negative = Credit balance
+2013,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,-7383.75,7383.75,Positive = Debit balance; Negative = Credit balance
+2014,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,8934.25,8934.25,Positive = Debit balance; Negative = Credit balance
+2015,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,15197.5,15197.5,Positive = Debit balance; Negative = Credit balance
+2016,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,6822.75,6822.75,Positive = Debit balance; Negative = Credit balance
+2017,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,8178.5,8178.5,Positive = Debit balance; Negative = Credit balance
+2018,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,12777.5,12777.5,Positive = Debit balance; Negative = Credit balance
+2019,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,9683.25,9683.25,Positive = Debit balance; Negative = Credit balance
+2020,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,3121.5,3121.5,Positive = Debit balance; Negative = Credit balance
+2021,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,5253.25,5253.25,Positive = Debit balance; Negative = Credit balance
+2022,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,982.25,982.25,Positive = Debit balance; Negative = Credit balance
+2023,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,-5790.0,5790.0,Positive = Debit balance; Negative = Credit balance
+2024,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,-1185.25,1185.25,Positive = Debit balance; Negative = Credit balance
+2025,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,-6248.25,6248.25,Positive = Debit balance; Negative = Credit balance
+2026,1119999,รวมเงินสด,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1110000,1119999,-5726.75,5726.75,Positive = Debit balance; Negative = Credit balance
+2011,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,26891518.46,26891518.46,Positive = Debit balance; Negative = Credit balance
+2012,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,15305046.0,15305046.0,Positive = Debit balance; Negative = Credit balance
+2013,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-2611621.12,2611621.12,Positive = Debit balance; Negative = Credit balance
+2014,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,2385230.96,2385230.96,Positive = Debit balance; Negative = Credit balance
+2015,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-550269.48,550269.48,Positive = Debit balance; Negative = Credit balance
+2016,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-991166.69,991166.69,Positive = Debit balance; Negative = Credit balance
+2017,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-15845671.07,15845671.07,Positive = Debit balance; Negative = Credit balance
+2018,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-24728407.73,24728407.73,Positive = Debit balance; Negative = Credit balance
+2019,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-26081026.84,26081026.84,Positive = Debit balance; Negative = Credit balance
+2020,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-16280212.11,16280212.11,Positive = Debit balance; Negative = Credit balance
+2021,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-26303791.54,26303791.54,Positive = Debit balance; Negative = Credit balance
+2022,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-15946694.72,15946694.72,Positive = Debit balance; Negative = Credit balance
+2023,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-33941874.84,33941874.84,Positive = Debit balance; Negative = Credit balance
+2024,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-31831058.86,31831058.86,Positive = Debit balance; Negative = Credit balance
+2025,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-15605830.61,15605830.61,Positive = Debit balance; Negative = Credit balance
+2026,1121999,รวมเงินฝากธนาคาร-กระแสรายวัน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1121000,1121999,-3952978.75,3952978.75,Positive = Debit balance; Negative = Credit balance
+2011,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-937370.49,937370.49,Positive = Debit balance; Negative = Credit balance
+2012,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-937370.49,937370.49,Positive = Debit balance; Negative = Credit balance
+2013,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,66837.21,66837.21,Positive = Debit balance; Negative = Credit balance
+2014,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,70402.42,70402.42,Positive = Debit balance; Negative = Credit balance
+2015,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,73876.37,73876.37,Positive = Debit balance; Negative = Credit balance
+2016,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,78574.3,78574.3,Positive = Debit balance; Negative = Credit balance
+2017,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-919432.37,919432.37,Positive = Debit balance; Negative = Credit balance
+2018,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920783.99,920783.99,Positive = Debit balance; Negative = Credit balance
+2019,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920725.99,920725.99,Positive = Debit balance; Negative = Credit balance
+2020,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920713.03,920713.03,Positive = Debit balance; Negative = Credit balance
+2021,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920704.81,920704.81,Positive = Debit balance; Negative = Credit balance
+2022,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920692.87,920692.87,Positive = Debit balance; Negative = Credit balance
+2023,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920630.61,920630.61,Positive = Debit balance; Negative = Credit balance
+2024,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920547.51,920547.51,Positive = Debit balance; Negative = Credit balance
+2025,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920496.71,920496.71,Positive = Debit balance; Negative = Credit balance
+2026,1122999,รวมเงินฝากธนาคาร-ออมทรัพย์,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1122000,1122999,-920496.71,920496.71,Positive = Debit balance; Negative = Credit balance
+2011,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,18515349.78,18515349.78,Positive = Debit balance; Negative = Credit balance
+2012,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,52643222.5,52643222.5,Positive = Debit balance; Negative = Credit balance
+2013,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,53863786.03,53863786.03,Positive = Debit balance; Negative = Credit balance
+2014,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,47954516.72,47954516.72,Positive = Debit balance; Negative = Credit balance
+2015,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,22517616.26,22517616.26,Positive = Debit balance; Negative = Credit balance
+2016,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,25544688.72,25544688.72,Positive = Debit balance; Negative = Credit balance
+2017,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,23814117.59,23814117.59,Positive = Debit balance; Negative = Credit balance
+2018,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,15831471.85,15831471.85,Positive = Debit balance; Negative = Credit balance
+2019,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,10686796.27,10686796.27,Positive = Debit balance; Negative = Credit balance
+2020,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,10681143.75,10681143.75,Positive = Debit balance; Negative = Credit balance
+2021,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,11918598.27,11918598.27,Positive = Debit balance; Negative = Credit balance
+2022,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,10939211.52,10939211.52,Positive = Debit balance; Negative = Credit balance
+2023,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,9688254.86,9688254.86,Positive = Debit balance; Negative = Credit balance
+2024,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,10408030.92,10408030.92,Positive = Debit balance; Negative = Credit balance
+2025,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,10927313.31,10927313.31,Positive = Debit balance; Negative = Credit balance
+2026,1123999,รวมเงินฝากธนาคาร-ประจำ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1123000,1123999,10950298.39,10950298.39,Positive = Debit balance; Negative = Credit balance
+2011,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,44469497.75,44469497.75,Positive = Debit balance; Negative = Credit balance
+2012,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,67010898.01,67010898.01,Positive = Debit balance; Negative = Credit balance
+2013,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,51319002.12,51319002.12,Positive = Debit balance; Negative = Credit balance
+2014,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,50410150.1,50410150.1,Positive = Debit balance; Negative = Credit balance
+2015,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,22041223.15,22041223.15,Positive = Debit balance; Negative = Credit balance
+2016,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,24632096.33,24632096.33,Positive = Debit balance; Negative = Credit balance
+2017,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,7049014.15,7049014.15,Positive = Debit balance; Negative = Credit balance
+2018,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,-9817719.87,9817719.87,Positive = Debit balance; Negative = Credit balance
+2019,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,-16314956.56,16314956.56,Positive = Debit balance; Negative = Credit balance
+2020,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,-6519781.39,6519781.39,Positive = Debit balance; Negative = Credit balance
+2021,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,-15305898.08,15305898.08,Positive = Debit balance; Negative = Credit balance
+2022,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,-5928176.07,5928176.07,Positive = Debit balance; Negative = Credit balance
+2023,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,-25174250.59,25174250.59,Positive = Debit balance; Negative = Credit balance
+2024,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,-22343575.45,22343575.45,Positive = Debit balance; Negative = Credit balance
+2025,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,-5599014.01,5599014.01,Positive = Debit balance; Negative = Credit balance
+2026,1129999,รวมเงินฝากธนาคาร,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1120000,1129999,6076822.93,6076822.93,Positive = Debit balance; Negative = Credit balance
+2011,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,-7021656.33,7021656.33,Positive = Debit balance; Negative = Credit balance
+2012,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,4517554.78,4517554.78,Positive = Debit balance; Negative = Credit balance
+2013,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,-2117926.9,2117926.9,Positive = Debit balance; Negative = Credit balance
+2014,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,2970651.39,2970651.39,Positive = Debit balance; Negative = Credit balance
+2015,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,29354719.0,29354719.0,Positive = Debit balance; Negative = Credit balance
+2016,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,48604347.68,48604347.68,Positive = Debit balance; Negative = Credit balance
+2017,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,53370954.04,53370954.04,Positive = Debit balance; Negative = Credit balance
+2018,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,63606568.77,63606568.77,Positive = Debit balance; Negative = Credit balance
+2019,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,59733643.58,59733643.58,Positive = Debit balance; Negative = Credit balance
+2020,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,64325353.73,64325353.73,Positive = Debit balance; Negative = Credit balance
+2021,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,56512940.45,56512940.45,Positive = Debit balance; Negative = Credit balance
+2022,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,79322640.09,79322640.09,Positive = Debit balance; Negative = Credit balance
+2023,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,68500690.84,68500690.84,Positive = Debit balance; Negative = Credit balance
+2024,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,70894738.48,70894738.48,Positive = Debit balance; Negative = Credit balance
+2025,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,59516157.49,59516157.49,Positive = Debit balance; Negative = Credit balance
+2026,1139999,รวมลูกหนี้การค้าและลูกหนี้อื่นๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1130000,1139999,61054112.76,61054112.76,Positive = Debit balance; Negative = Credit balance
+2011,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-18633503.42,18633503.42,Positive = Debit balance; Negative = Credit balance
+2012,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-27813362.99,27813362.99,Positive = Debit balance; Negative = Credit balance
+2013,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-23041701.3,23041701.3,Positive = Debit balance; Negative = Credit balance
+2014,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-12736184.23,12736184.23,Positive = Debit balance; Negative = Credit balance
+2015,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-18216410.32,18216410.32,Positive = Debit balance; Negative = Credit balance
+2016,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-28425717.46,28425717.46,Positive = Debit balance; Negative = Credit balance
+2017,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-26611137.84,26611137.84,Positive = Debit balance; Negative = Credit balance
+2018,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-27765060.14,27765060.14,Positive = Debit balance; Negative = Credit balance
+2019,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-34781234.09,34781234.09,Positive = Debit balance; Negative = Credit balance
+2020,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-49523937.56,49523937.56,Positive = Debit balance; Negative = Credit balance
+2021,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-39005880.81,39005880.81,Positive = Debit balance; Negative = Credit balance
+2022,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-31809331.53,31809331.53,Positive = Debit balance; Negative = Credit balance
+2023,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,23353006.0,23353006.0,Positive = Debit balance; Negative = Credit balance
+2024,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-5363947.29,5363947.29,Positive = Debit balance; Negative = Credit balance
+2025,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-21273590.96,21273590.96,Positive = Debit balance; Negative = Credit balance
+2026,1149999,รวมสินค้าคงเหลือ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1140000,1149999,-26339011.19,26339011.19,Positive = Debit balance; Negative = Credit balance
+2011,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-1074319.44,1074319.44,Positive = Debit balance; Negative = Credit balance
+2012,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-20654.96,20654.96,Positive = Debit balance; Negative = Credit balance
+2013,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-42182.94,42182.94,Positive = Debit balance; Negative = Credit balance
+2014,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-513629.97,513629.97,Positive = Debit balance; Negative = Credit balance
+2015,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,1639148.56,1639148.56,Positive = Debit balance; Negative = Credit balance
+2016,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-50627.25,50627.25,Positive = Debit balance; Negative = Credit balance
+2017,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-962133.52,962133.52,Positive = Debit balance; Negative = Credit balance
+2018,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-1016804.47,1016804.47,Positive = Debit balance; Negative = Credit balance
+2019,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-666409.64,666409.64,Positive = Debit balance; Negative = Credit balance
+2020,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,-686782.83,686782.83,Positive = Debit balance; Negative = Credit balance
+2021,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,1368446.11,1368446.11,Positive = Debit balance; Negative = Credit balance
+2022,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,646625.59,646625.59,Positive = Debit balance; Negative = Credit balance
+2023,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,1495570.81,1495570.81,Positive = Debit balance; Negative = Credit balance
+2024,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,4365366.61,4365366.61,Positive = Debit balance; Negative = Credit balance
+2025,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,2178322.73,2178322.73,Positive = Debit balance; Negative = Credit balance
+2026,1151999,รวมค่าใช้จ่ายจ่ายล่วงหน้า,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1151000,1151999,3791428.05,3791428.05,Positive = Debit balance; Negative = Credit balance
+2011,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-80270.0,80270.0,Positive = Debit balance; Negative = Credit balance
+2012,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-73651.0,73651.0,Positive = Debit balance; Negative = Credit balance
+2013,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-96151.0,96151.0,Positive = Debit balance; Negative = Credit balance
+2014,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,11949.0,11949.0,Positive = Debit balance; Negative = Credit balance
+2015,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,131199.0,131199.0,Positive = Debit balance; Negative = Credit balance
+2016,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-5804.0,5804.0,Positive = Debit balance; Negative = Credit balance
+2017,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-86151.0,86151.0,Positive = Debit balance; Negative = Credit balance
+2018,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-68551.0,68551.0,Positive = Debit balance; Negative = Credit balance
+2019,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-6151.0,6151.0,Positive = Debit balance; Negative = Credit balance
+2020,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-52451.0,52451.0,Positive = Debit balance; Negative = Credit balance
+2021,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-69654.0,69654.0,Positive = Debit balance; Negative = Credit balance
+2022,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-89770.0,89770.0,Positive = Debit balance; Negative = Credit balance
+2023,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-49151.0,49151.0,Positive = Debit balance; Negative = Credit balance
+2024,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-81901.0,81901.0,Positive = Debit balance; Negative = Credit balance
+2025,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-23151.0,23151.0,Positive = Debit balance; Negative = Credit balance
+2026,1152999,รวมเงินยืมทดรองจ่าย,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1152000,1152999,-12151.0,12151.0,Positive = Debit balance; Negative = Credit balance
+2011,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2012,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2013,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2014,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2015,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2016,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2017,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2018,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2019,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2020,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2021,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2022,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2023,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2024,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2025,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2026,1153999,รวมสำรองภาษี,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1153000,1153999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2011,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,-0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2012,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2013,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,-0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2014,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2015,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2016,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2017,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2018,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2019,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2020,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,13111.06,13111.06,Positive = Debit balance; Negative = Credit balance
+2021,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,41338.64,41338.64,Positive = Debit balance; Negative = Credit balance
+2022,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,612385.73,612385.73,Positive = Debit balance; Negative = Credit balance
+2023,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,842227.41,842227.41,Positive = Debit balance; Negative = Credit balance
+2024,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,-223583.54,223583.54,Positive = Debit balance; Negative = Credit balance
+2025,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,-49983.18,49983.18,Positive = Debit balance; Negative = Credit balance
+2026,1154004,รวมภาษีซื้อ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,False,1154000,1154004,739639.66,739639.66,Positive = Debit balance; Negative = Credit balance
+2011,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-1154589.44,1154589.44,Positive = Debit balance; Negative = Credit balance
+2012,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-94305.96,94305.96,Positive = Debit balance; Negative = Credit balance
+2013,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-138333.94,138333.94,Positive = Debit balance; Negative = Credit balance
+2014,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-501680.97,501680.97,Positive = Debit balance; Negative = Credit balance
+2015,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,1770347.56,1770347.56,Positive = Debit balance; Negative = Credit balance
+2016,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-56431.25,56431.25,Positive = Debit balance; Negative = Credit balance
+2017,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-1048284.52,1048284.52,Positive = Debit balance; Negative = Credit balance
+2018,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-1085355.47,1085355.47,Positive = Debit balance; Negative = Credit balance
+2019,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-672560.64,672560.64,Positive = Debit balance; Negative = Credit balance
+2020,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,-726122.77,726122.77,Positive = Debit balance; Negative = Credit balance
+2021,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,1340130.75,1340130.75,Positive = Debit balance; Negative = Credit balance
+2022,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,1169241.32,1169241.32,Positive = Debit balance; Negative = Credit balance
+2023,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,2288647.22,2288647.22,Positive = Debit balance; Negative = Credit balance
+2024,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,4059882.07,4059882.07,Positive = Debit balance; Negative = Credit balance
+2025,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,2105188.55,2105188.55,Positive = Debit balance; Negative = Credit balance
+2026,1154999,รวมสินทรัพย์หมุนเวียนอื่น ๆ,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,False,True,1150000,1154999,4518916.71,4518916.71,Positive = Debit balance; Negative = Credit balance
+2011,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,17658169.31,17658169.31,Positive = Debit balance; Negative = Credit balance
+2012,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,43617326.09,43617326.09,Positive = Debit balance; Negative = Credit balance
+2013,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,26013656.23,26013656.23,Positive = Debit balance; Negative = Credit balance
+2014,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,40151870.54,40151870.54,Positive = Debit balance; Negative = Credit balance
+2015,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,34965076.89,34965076.89,Positive = Debit balance; Negative = Credit balance
+2016,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,44761118.05,44761118.05,Positive = Debit balance; Negative = Credit balance
+2017,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,32768724.33,32768724.33,Positive = Debit balance; Negative = Credit balance
+2018,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,24951210.79,24951210.79,Positive = Debit balance; Negative = Credit balance
+2019,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,7974575.54,7974575.54,Positive = Debit balance; Negative = Credit balance
+2020,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,7558633.51,7558633.51,Positive = Debit balance; Negative = Credit balance
+2021,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,3546545.56,3546545.56,Positive = Debit balance; Negative = Credit balance
+2022,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,42755356.06,42755356.06,Positive = Debit balance; Negative = Credit balance
+2023,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,68962303.47,68962303.47,Positive = Debit balance; Negative = Credit balance
+2024,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,47245912.56,47245912.56,Positive = Debit balance; Negative = Credit balance
+2025,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,34742492.82,34742492.82,Positive = Debit balance; Negative = Credit balance
+2026,1199999,รวมสินทรัพย์หมุนเวียน,Assets,สินทรัพย์,Current Assets,สินทรัพย์หมุนเวียน,True,False,1100000,1199999,45305114.46,45305114.46,Positive = Debit balance; Negative = Credit balance
+2011,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2012,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2013,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,1200000.0,1200000.0,Positive = Debit balance; Negative = Credit balance
+2014,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,1200000.0,1200000.0,Positive = Debit balance; Negative = Credit balance
+2015,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,1200000.0,1200000.0,Positive = Debit balance; Negative = Credit balance
+2016,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,1200000.0,1200000.0,Positive = Debit balance; Negative = Credit balance
+2017,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2018,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2019,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2020,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2021,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2022,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2023,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2024,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2025,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2026,1219999,รวมเงินลงทุนในบริษัทอื่น ๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1210000,1219999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2011,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,8376567.45,8376567.45,Positive = Debit balance; Negative = Credit balance
+2012,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,8650776.11,8650776.11,Positive = Debit balance; Negative = Credit balance
+2013,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,7342148.41,7342148.41,Positive = Debit balance; Negative = Credit balance
+2014,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,14435922.19,14435922.19,Positive = Debit balance; Negative = Credit balance
+2015,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,9648882.23,9648882.23,Positive = Debit balance; Negative = Credit balance
+2016,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,7581496.29,7581496.29,Positive = Debit balance; Negative = Credit balance
+2017,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,6022475.49,6022475.49,Positive = Debit balance; Negative = Credit balance
+2018,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,4217216.69,4217216.69,Positive = Debit balance; Negative = Credit balance
+2019,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,3102874.81,3102874.81,Positive = Debit balance; Negative = Credit balance
+2020,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,2569839.23,2569839.23,Positive = Debit balance; Negative = Credit balance
+2021,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,3244722.32,3244722.32,Positive = Debit balance; Negative = Credit balance
+2022,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,-677202.37,677202.37,Positive = Debit balance; Negative = Credit balance
+2023,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,-2581436.93,2581436.93,Positive = Debit balance; Negative = Credit balance
+2024,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,-3589373.71,3589373.71,Positive = Debit balance; Negative = Credit balance
+2025,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,-1593416.89,1593416.89,Positive = Debit balance; Negative = Credit balance
+2026,1229999,รวมที่ดิน อาคาร และอุปกรณ์,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1220000,1229999,-1942937.26,1942937.26,Positive = Debit balance; Negative = Credit balance
+2011,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-200000.01,200000.01,Positive = Debit balance; Negative = Credit balance
+2012,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2013,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2014,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2015,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2016,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2017,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2018,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2019,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2020,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2021,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2022,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2023,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2024,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2025,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2026,1239999,รวมสินทรัพย์ไม่มีตัวตน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1230000,1239999,-342076.16,342076.16,Positive = Debit balance; Negative = Credit balance
+2011,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-7750.0,7750.0,Positive = Debit balance; Negative = Credit balance
+2012,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-305350.0,305350.0,Positive = Debit balance; Negative = Credit balance
+2013,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-283750.0,283750.0,Positive = Debit balance; Negative = Credit balance
+2014,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-223350.0,223350.0,Positive = Debit balance; Negative = Credit balance
+2015,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-66300.0,66300.0,Positive = Debit balance; Negative = Credit balance
+2016,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-144300.0,144300.0,Positive = Debit balance; Negative = Credit balance
+2017,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,195700.0,195700.0,Positive = Debit balance; Negative = Credit balance
+2018,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-181643.0,181643.0,Positive = Debit balance; Negative = Credit balance
+2019,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-117643.0,117643.0,Positive = Debit balance; Negative = Credit balance
+2020,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-90343.0,90343.0,Positive = Debit balance; Negative = Credit balance
+2021,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,156214.24,156214.24,Positive = Debit balance; Negative = Credit balance
+2022,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-50985.39,50985.39,Positive = Debit balance; Negative = Credit balance
+2023,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,22869.91,22869.91,Positive = Debit balance; Negative = Credit balance
+2024,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-30069.51,30069.51,Positive = Debit balance; Negative = Credit balance
+2025,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-299543.0,299543.0,Positive = Debit balance; Negative = Credit balance
+2026,1249999,รวมสินทรัพย์ไม่หมุนเวียนอื่นๆ,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,False,False,1240000,1249999,-299543.0,299543.0,Positive = Debit balance; Negative = Credit balance
+2011,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,8168817.44,8168817.44,Positive = Debit balance; Negative = Credit balance
+2012,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,8003349.95,8003349.95,Positive = Debit balance; Negative = Credit balance
+2013,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,7916322.25,7916322.25,Positive = Debit balance; Negative = Credit balance
+2014,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,15070496.03,15070496.03,Positive = Debit balance; Negative = Credit balance
+2015,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,10440506.07,10440506.07,Positive = Debit balance; Negative = Credit balance
+2016,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,8295120.13,8295120.13,Positive = Debit balance; Negative = Credit balance
+2017,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,5876099.33,5876099.33,Positive = Debit balance; Negative = Credit balance
+2018,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,3693497.53,3693497.53,Positive = Debit balance; Negative = Credit balance
+2019,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,2643155.65,2643155.65,Positive = Debit balance; Negative = Credit balance
+2020,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,2137420.07,2137420.07,Positive = Debit balance; Negative = Credit balance
+2021,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,3058860.4,3058860.4,Positive = Debit balance; Negative = Credit balance
+2022,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,-1070263.92,1070263.92,Positive = Debit balance; Negative = Credit balance
+2023,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,-2900643.18,2900643.18,Positive = Debit balance; Negative = Credit balance
+2024,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,-3961519.38,3961519.38,Positive = Debit balance; Negative = Credit balance
+2025,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,-2235036.05,2235036.05,Positive = Debit balance; Negative = Credit balance
+2026,1299999,รวมสินทรัพย์ไม่หมุนเวียน,Assets,สินทรัพย์,Non-Current Assets,สินทรัพย์ไม่หมุนเวียน,True,False,1200000,1299999,-2584556.42,2584556.42,Positive = Debit balance; Negative = Credit balance
+2011,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,25826986.75,25826986.75,Positive = Debit balance; Negative = Credit balance
+2012,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,51620676.04,51620676.04,Positive = Debit balance; Negative = Credit balance
+2013,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,33929978.48,33929978.48,Positive = Debit balance; Negative = Credit balance
+2014,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,55222366.57,55222366.57,Positive = Debit balance; Negative = Credit balance
+2015,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,45405582.96,45405582.96,Positive = Debit balance; Negative = Credit balance
+2016,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,53056238.18,53056238.18,Positive = Debit balance; Negative = Credit balance
+2017,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,38644823.66,38644823.66,Positive = Debit balance; Negative = Credit balance
+2018,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,28644708.32,28644708.32,Positive = Debit balance; Negative = Credit balance
+2019,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,10617731.19,10617731.19,Positive = Debit balance; Negative = Credit balance
+2020,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,9696053.58,9696053.58,Positive = Debit balance; Negative = Credit balance
+2021,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,6605405.96,6605405.96,Positive = Debit balance; Negative = Credit balance
+2022,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,41685092.14,41685092.14,Positive = Debit balance; Negative = Credit balance
+2023,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,66061660.29,66061660.29,Positive = Debit balance; Negative = Credit balance
+2024,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,43284393.18,43284393.18,Positive = Debit balance; Negative = Credit balance
+2025,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,32507456.77,32507456.77,Positive = Debit balance; Negative = Credit balance
+2026,1999999,รวมสินทรัพย์,Assets,สินทรัพย์,Total Assets,รวมสินทรัพย์,True,False,1000000,1999999,42720558.04,42720558.04,Positive = Debit balance; Negative = Credit balance
+2011,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2012,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2013,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2014,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2015,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2016,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2017,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2018,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2019,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2020,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2021,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2022,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2023,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2024,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2025,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2026,2119999,รวมเงินเบิกเกินบัญชี,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2110000,2119999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2011,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-15935563.05,15935563.05,Positive = Debit balance; Negative = Credit balance
+2012,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-9739790.84,9739790.84,Positive = Debit balance; Negative = Credit balance
+2013,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-14784771.77,14784771.77,Positive = Debit balance; Negative = Credit balance
+2014,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-35610180.75,35610180.75,Positive = Debit balance; Negative = Credit balance
+2015,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-27647062.17,27647062.17,Positive = Debit balance; Negative = Credit balance
+2016,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-40148323.75,40148323.75,Positive = Debit balance; Negative = Credit balance
+2017,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-45894300.09,45894300.09,Positive = Debit balance; Negative = Credit balance
+2018,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-44600224.41,44600224.41,Positive = Debit balance; Negative = Credit balance
+2019,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-34166156.94,34166156.94,Positive = Debit balance; Negative = Credit balance
+2020,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-62547270.39,62547270.39,Positive = Debit balance; Negative = Credit balance
+2021,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-41922962.86,41922962.86,Positive = Debit balance; Negative = Credit balance
+2022,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-69492065.12,69492065.12,Positive = Debit balance; Negative = Credit balance
+2023,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-91047386.47,91047386.47,Positive = Debit balance; Negative = Credit balance
+2024,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-62451091.4,62451091.4,Positive = Debit balance; Negative = Credit balance
+2025,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-48105489.27,48105489.27,Positive = Debit balance; Negative = Credit balance
+2026,2129999,รวมเงินกู้ยืมระยะสั้น,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2120000,2129999,-48648465.63,48648465.63,Positive = Debit balance; Negative = Credit balance
+2011,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,11895538.65,11895538.65,Positive = Debit balance; Negative = Credit balance
+2012,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,-3746478.01,3746478.01,Positive = Debit balance; Negative = Credit balance
+2013,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,15219384.52,15219384.52,Positive = Debit balance; Negative = Credit balance
+2014,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,12152660.17,12152660.17,Positive = Debit balance; Negative = Credit balance
+2015,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,2189365.6,2189365.6,Positive = Debit balance; Negative = Credit balance
+2016,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,6782113.66,6782113.66,Positive = Debit balance; Negative = Credit balance
+2017,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,10121951.83,10121951.83,Positive = Debit balance; Negative = Credit balance
+2018,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,13422597.09,13422597.09,Positive = Debit balance; Negative = Credit balance
+2019,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,6521156.43,6521156.43,Positive = Debit balance; Negative = Credit balance
+2020,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,27855071.68,27855071.68,Positive = Debit balance; Negative = Credit balance
+2021,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,14303080.33,14303080.33,Positive = Debit balance; Negative = Credit balance
+2022,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,20784154.49,20784154.49,Positive = Debit balance; Negative = Credit balance
+2023,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,27677481.79,27677481.79,Positive = Debit balance; Negative = Credit balance
+2024,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,15690033.26,15690033.26,Positive = Debit balance; Negative = Credit balance
+2025,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,27921157.94,27921157.94,Positive = Debit balance; Negative = Credit balance
+2026,2139999,รวมเจ้าหนี้การค้า และค่าใช้จ่ายค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2130000,2139999,26372540.54,26372540.54,Positive = Debit balance; Negative = Credit balance
+2011,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-1113766.76,1113766.76,Positive = Debit balance; Negative = Credit balance
+2012,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-2730112.87,2730112.87,Positive = Debit balance; Negative = Credit balance
+2013,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-1286120.55,1286120.55,Positive = Debit balance; Negative = Credit balance
+2014,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-1292631.25,1292631.25,Positive = Debit balance; Negative = Credit balance
+2015,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-938952.79,938952.79,Positive = Debit balance; Negative = Credit balance
+2016,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-1354014.31,1354014.31,Positive = Debit balance; Negative = Credit balance
+2017,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-443853.45,443853.45,Positive = Debit balance; Negative = Credit balance
+2018,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-1031383.54,1031383.54,Positive = Debit balance; Negative = Credit balance
+2019,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-185097.15,185097.15,Positive = Debit balance; Negative = Credit balance
+2020,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2021,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-17571.0,17571.0,Positive = Debit balance; Negative = Credit balance
+2022,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-692571.92,692571.92,Positive = Debit balance; Negative = Credit balance
+2023,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-606960.41,606960.41,Positive = Debit balance; Negative = Credit balance
+2024,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,-454242.47,454242.47,Positive = Debit balance; Negative = Credit balance
+2025,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2026,2149999,รวมค่าภาษีนิติบุคคลค้างจ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2140000,2149999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2011,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-131803.57,131803.57,Positive = Debit balance; Negative = Credit balance
+2012,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,115540.58,115540.58,Positive = Debit balance; Negative = Credit balance
+2013,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,21428.46,21428.46,Positive = Debit balance; Negative = Credit balance
+2014,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,25227.61,25227.61,Positive = Debit balance; Negative = Credit balance
+2015,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,12347.6,12347.6,Positive = Debit balance; Negative = Credit balance
+2016,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-64695.19,64695.19,Positive = Debit balance; Negative = Credit balance
+2017,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-265708.14,265708.14,Positive = Debit balance; Negative = Credit balance
+2018,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-23834.3,23834.3,Positive = Debit balance; Negative = Credit balance
+2019,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-105710.52,105710.52,Positive = Debit balance; Negative = Credit balance
+2020,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-186580.16,186580.16,Positive = Debit balance; Negative = Credit balance
+2021,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-55014.26,55014.26,Positive = Debit balance; Negative = Credit balance
+2022,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-57017.32,57017.32,Positive = Debit balance; Negative = Credit balance
+2023,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-277008.63,277008.63,Positive = Debit balance; Negative = Credit balance
+2024,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-42387.44,42387.44,Positive = Debit balance; Negative = Credit balance
+2025,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,-706923.08,706923.08,Positive = Debit balance; Negative = Credit balance
+2026,2159999,รวมค่าภาษี หัก ณ ที่จ่าย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2150000,2159999,111371.71,111371.71,Positive = Debit balance; Negative = Credit balance
+2011,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,727172.62,727172.62,Positive = Debit balance; Negative = Credit balance
+2012,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,727172.62,727172.62,Positive = Debit balance; Negative = Credit balance
+2013,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,727172.62,727172.62,Positive = Debit balance; Negative = Credit balance
+2014,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,727172.62,727172.62,Positive = Debit balance; Negative = Credit balance
+2015,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,626860.12,626860.12,Positive = Debit balance; Negative = Credit balance
+2016,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,715724.62,715724.62,Positive = Debit balance; Negative = Credit balance
+2017,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,549113.62,549113.62,Positive = Debit balance; Negative = Credit balance
+2018,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,434415.62,434415.62,Positive = Debit balance; Negative = Credit balance
+2019,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,533283.62,533283.62,Positive = Debit balance; Negative = Credit balance
+2020,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,255704.42,255704.42,Positive = Debit balance; Negative = Credit balance
+2021,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,724754.42,724754.42,Positive = Debit balance; Negative = Credit balance
+2022,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,726493.17,726493.17,Positive = Debit balance; Negative = Credit balance
+2023,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,-440305.58,440305.58,Positive = Debit balance; Negative = Credit balance
+2024,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,730104.42,730104.42,Positive = Debit balance; Negative = Credit balance
+2025,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,-130322.08,130322.08,Positive = Debit balance; Negative = Credit balance
+2026,2169999,รวมรายได้รับล่วงหน้า,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2160000,2169999,22673.92,22673.92,Positive = Debit balance; Negative = Credit balance
+2011,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-451114.3,451114.3,Positive = Debit balance; Negative = Credit balance
+2012,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-121255.28,121255.28,Positive = Debit balance; Negative = Credit balance
+2013,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-257014.48,257014.48,Positive = Debit balance; Negative = Credit balance
+2014,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-175281.82,175281.82,Positive = Debit balance; Negative = Credit balance
+2015,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-136987.81,136987.81,Positive = Debit balance; Negative = Credit balance
+2016,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-103057.03,103057.03,Positive = Debit balance; Negative = Credit balance
+2017,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-98815.73,98815.73,Positive = Debit balance; Negative = Credit balance
+2018,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-112149.73,112149.73,Positive = Debit balance; Negative = Credit balance
+2019,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-103242.73,103242.73,Positive = Debit balance; Negative = Credit balance
+2020,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-688035.78,688035.78,Positive = Debit balance; Negative = Credit balance
+2021,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-150283.73,150283.73,Positive = Debit balance; Negative = Credit balance
+2022,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-172571.45,172571.45,Positive = Debit balance; Negative = Credit balance
+2023,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,12117.01,12117.01,Positive = Debit balance; Negative = Credit balance
+2024,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-384316.47,384316.47,Positive = Debit balance; Negative = Credit balance
+2025,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,13660.27,13660.27,Positive = Debit balance; Negative = Credit balance
+2026,2179999,รวมภาษีขาย,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,False,False,2170000,2179999,-2033514.48,2033514.48,Positive = Debit balance; Negative = Credit balance
+2011,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-5009536.41,5009536.41,Positive = Debit balance; Negative = Credit balance
+2012,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-15494923.8,15494923.8,Positive = Debit balance; Negative = Credit balance
+2013,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-359921.2,359921.2,Positive = Debit balance; Negative = Credit balance
+2014,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-24173033.42,24173033.42,Positive = Debit balance; Negative = Credit balance
+2015,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-25894429.45,25894429.45,Positive = Debit balance; Negative = Credit balance
+2016,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-34172252.0,34172252.0,Positive = Debit balance; Negative = Credit balance
+2017,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-36031611.96,36031611.96,Positive = Debit balance; Negative = Credit balance
+2018,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-31910579.27,31910579.27,Positive = Debit balance; Negative = Credit balance
+2019,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-27505767.29,27505767.29,Positive = Debit balance; Negative = Credit balance
+2020,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-35311110.23,35311110.23,Positive = Debit balance; Negative = Credit balance
+2021,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-27117997.1,27117997.1,Positive = Debit balance; Negative = Credit balance
+2022,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-48903578.15,48903578.15,Positive = Debit balance; Negative = Credit balance
+2023,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-64682062.29,64682062.29,Positive = Debit balance; Negative = Credit balance
+2024,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-46911900.1,46911900.1,Positive = Debit balance; Negative = Credit balance
+2025,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-21007916.22,21007916.22,Positive = Debit balance; Negative = Credit balance
+2026,2199999,รวมหนี้สินหมุนเวียน,Liabilities,หนี้สิน,Current Liabilities,หนี้สินหมุนเวียน,True,False,2100000,2199999,-24175393.94,24175393.94,Positive = Debit balance; Negative = Credit balance
+2011,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,-1747176.11,1747176.11,Positive = Debit balance; Negative = Credit balance
+2012,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,-645808.11,645808.11,Positive = Debit balance; Negative = Credit balance
+2013,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,1724219.08,1724219.08,Positive = Debit balance; Negative = Credit balance
+2014,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,-429717.0,429717.0,Positive = Debit balance; Negative = Credit balance
+2015,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,1722864.0,1722864.0,Positive = Debit balance; Negative = Credit balance
+2016,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,2106696.0,2106696.0,Positive = Debit balance; Negative = Credit balance
+2017,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,1975648.64,1975648.64,Positive = Debit balance; Negative = Credit balance
+2018,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,2376020.04,2376020.04,Positive = Debit balance; Negative = Credit balance
+2019,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,2840614.97,2840614.97,Positive = Debit balance; Negative = Credit balance
+2020,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,3575302.97,3575302.97,Positive = Debit balance; Negative = Credit balance
+2021,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,179940.11,179940.11,Positive = Debit balance; Negative = Credit balance
+2022,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,1553744.71,1553744.71,Positive = Debit balance; Negative = Credit balance
+2023,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,2639388.78,2639388.78,Positive = Debit balance; Negative = Credit balance
+2024,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,3716724.78,3716724.78,Positive = Debit balance; Negative = Credit balance
+2025,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,4334499.0,4334499.0,Positive = Debit balance; Negative = Credit balance
+2026,2299999,รวมหนี้สินไม่หมุนเวียน,Liabilities,หนี้สิน,Non-Current Liabilities,หนี้สินไม่หมุนเวียน,True,False,2200000,2299999,4334499.0,4334499.0,Positive = Debit balance; Negative = Credit balance
+2011,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-6756712.52,6756712.52,Positive = Debit balance; Negative = Credit balance
+2012,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-16140731.91,16140731.91,Positive = Debit balance; Negative = Credit balance
+2013,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,1364297.88,1364297.88,Positive = Debit balance; Negative = Credit balance
+2014,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-24602750.42,24602750.42,Positive = Debit balance; Negative = Credit balance
+2015,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-24171565.45,24171565.45,Positive = Debit balance; Negative = Credit balance
+2016,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-32065556.0,32065556.0,Positive = Debit balance; Negative = Credit balance
+2017,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-34055963.32,34055963.32,Positive = Debit balance; Negative = Credit balance
+2018,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-29534559.23,29534559.23,Positive = Debit balance; Negative = Credit balance
+2019,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-24665152.32,24665152.32,Positive = Debit balance; Negative = Credit balance
+2020,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-31735807.26,31735807.26,Positive = Debit balance; Negative = Credit balance
+2021,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-26938056.99,26938056.99,Positive = Debit balance; Negative = Credit balance
+2022,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-47349833.44,47349833.44,Positive = Debit balance; Negative = Credit balance
+2023,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-62042673.51,62042673.51,Positive = Debit balance; Negative = Credit balance
+2024,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-43195175.32,43195175.32,Positive = Debit balance; Negative = Credit balance
+2025,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-16673417.22,16673417.22,Positive = Debit balance; Negative = Credit balance
+2026,2999999,รวมหนี้สิน,Liabilities,หนี้สิน,Total Liabilities,รวมหนี้สิน,True,False,2000000,2999999,-19840894.94,19840894.94,Positive = Debit balance; Negative = Credit balance
+2011,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,1665118.14,1665118.14,Positive = Debit balance; Negative = Credit balance
+2012,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,3480015.62,3480015.62,Positive = Debit balance; Negative = Credit balance
+2013,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,4300485.93,4300485.93,Positive = Debit balance; Negative = Credit balance
+2014,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,4731697.97,4731697.97,Positive = Debit balance; Negative = Credit balance
+2015,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,6756479.54,6756479.54,Positive = Debit balance; Negative = Credit balance
+2016,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,9001556.49,9001556.49,Positive = Debit balance; Negative = Credit balance
+2017,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,7332905.76,7332905.76,Positive = Debit balance; Negative = Credit balance
+2018,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,7972100.7,7972100.7,Positive = Debit balance; Negative = Credit balance
+2019,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,8995348.27,8995348.27,Positive = Debit balance; Negative = Credit balance
+2020,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,8995348.27,8995348.27,Positive = Debit balance; Negative = Credit balance
+2021,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,8995348.27,8995348.27,Positive = Debit balance; Negative = Credit balance
+2022,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,8995348.27,8995348.27,Positive = Debit balance; Negative = Credit balance
+2023,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,8995348.27,8995348.27,Positive = Debit balance; Negative = Credit balance
+2024,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,8995348.27,8995348.27,Positive = Debit balance; Negative = Credit balance
+2025,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,14035348.27,14035348.27,Positive = Debit balance; Negative = Credit balance
+2026,3999999,รวมส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,Equity,ส่วนของผู้ถือหุ้น,True,False,3000000,3999999,14035348.27,14035348.27,Positive = Debit balance; Negative = Credit balance
+2011,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,12252858.86,12252858.86,Positive = Debit balance; Negative = Credit balance
+2012,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,5554575.48,5554575.48,Positive = Debit balance; Negative = Credit balance
+2013,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,4536756.9,4536756.9,Positive = Debit balance; Negative = Credit balance
+2014,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,6354245.69,6354245.69,Positive = Debit balance; Negative = Credit balance
+2015,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,1145711.3,1145711.3,Positive = Debit balance; Negative = Credit balance
+2016,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,407252.62,407252.62,Positive = Debit balance; Negative = Credit balance
+2017,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,112000.0,112000.0,Positive = Debit balance; Negative = Credit balance
+2018,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,1685728.33,1685728.33,Positive = Debit balance; Negative = Credit balance
+2019,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,3858005.31,3858005.31,Positive = Debit balance; Negative = Credit balance
+2020,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,2575696.04,2575696.04,Positive = Debit balance; Negative = Credit balance
+2021,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,2388039.2,2388039.2,Positive = Debit balance; Negative = Credit balance
+2022,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,4632456.88,4632456.88,Positive = Debit balance; Negative = Credit balance
+2023,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,3105740.6,3105740.6,Positive = Debit balance; Negative = Credit balance
+2024,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,1814275.62,1814275.62,Positive = Debit balance; Negative = Credit balance
+2025,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,11810847.56,11810847.56,Positive = Debit balance; Negative = Credit balance
+2026,4129999,รวมรับคืนสินค้า,Revenue,รายได้,Sales Returns,รับคืนสินค้า,False,False,4120000,4129999,1749730.16,1749730.16,Positive = Debit balance; Negative = Credit balance
+2011,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,36178.08,36178.08,Positive = Debit balance; Negative = Credit balance
+2012,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,-1640.97,1640.97,Positive = Debit balance; Negative = Credit balance
+2013,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,65298.44,65298.44,Positive = Debit balance; Negative = Credit balance
+2014,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,9348.88,9348.88,Positive = Debit balance; Negative = Credit balance
+2015,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,23053.49,23053.49,Positive = Debit balance; Negative = Credit balance
+2016,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,-18329.35,18329.35,Positive = Debit balance; Negative = Credit balance
+2017,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,-7941.6,7941.6,Positive = Debit balance; Negative = Credit balance
+2018,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,2588.73,2588.73,Positive = Debit balance; Negative = Credit balance
+2019,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,-306648.36,306648.36,Positive = Debit balance; Negative = Credit balance
+2020,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,-32.86,32.86,Positive = Debit balance; Negative = Credit balance
+2021,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2022,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2023,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,-0.11,0.11,Positive = Debit balance; Negative = Credit balance
+2024,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2025,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,-0.12,0.12,Positive = Debit balance; Negative = Credit balance
+2026,4139999,รวมส่วนลดจ่ายจากการขาย,Revenue,รายได้,Sales Discounts,ส่วนลดจ่าย,False,False,4130000,4139999,0.0,0.0,Positive = Debit balance; Negative = Credit balance
+2011,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-275251618.75,275251618.75,Positive = Debit balance; Negative = Credit balance
+2012,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-306845397.3,306845397.3,Positive = Debit balance; Negative = Credit balance
+2013,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-247566968.66,247566968.66,Positive = Debit balance; Negative = Credit balance
+2014,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-251444100.46,251444100.46,Positive = Debit balance; Negative = Credit balance
+2015,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-245601646.14,245601646.14,Positive = Debit balance; Negative = Credit balance
+2016,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-269315999.93,269315999.93,Positive = Debit balance; Negative = Credit balance
+2017,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-197335976.31,197335976.31,Positive = Debit balance; Negative = Credit balance
+2018,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-212051314.59,212051314.59,Positive = Debit balance; Negative = Credit balance
+2019,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-193962428.31,193962428.31,Positive = Debit balance; Negative = Credit balance
+2020,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-168336707.53,168336707.53,Positive = Debit balance; Negative = Credit balance
+2021,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-182757476.97,182757476.97,Positive = Debit balance; Negative = Credit balance
+2022,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-219335981.27,219335981.27,Positive = Debit balance; Negative = Credit balance
+2023,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-232001454.3,232001454.3,Positive = Debit balance; Negative = Credit balance
+2024,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-211702444.3,211702444.3,Positive = Debit balance; Negative = Credit balance
+2025,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-232981280.85,232981280.85,Positive = Debit balance; Negative = Credit balance
+2026,4199999,รายได้จากการขายสินค้า,Revenue,รายได้,Sales Revenue,รายได้จากการขาย,False,True,4100000,4199999,-61724859.56,61724859.56,Positive = Debit balance; Negative = Credit balance
+2011,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-2435986.12,2435986.12,Positive = Debit balance; Negative = Credit balance
+2012,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-3663539.74,3663539.74,Positive = Debit balance; Negative = Credit balance
+2013,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-2214303.71,2214303.71,Positive = Debit balance; Negative = Credit balance
+2014,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-1989787.79,1989787.79,Positive = Debit balance; Negative = Credit balance
+2015,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,2005519.75,2005519.75,Positive = Debit balance; Negative = Credit balance
+2016,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-2783892.18,2783892.18,Positive = Debit balance; Negative = Credit balance
+2017,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,73742.28,73742.28,Positive = Debit balance; Negative = Credit balance
+2018,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-3238691.57,3238691.57,Positive = Debit balance; Negative = Credit balance
+2019,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-3004760.22,3004760.22,Positive = Debit balance; Negative = Credit balance
+2020,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-1485702.12,1485702.12,Positive = Debit balance; Negative = Credit balance
+2021,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-1975379.57,1975379.57,Positive = Debit balance; Negative = Credit balance
+2022,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-1129976.52,1129976.52,Positive = Debit balance; Negative = Credit balance
+2023,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-462575.23,462575.23,Positive = Debit balance; Negative = Credit balance
+2024,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-299427.36,299427.36,Positive = Debit balance; Negative = Credit balance
+2025,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-6238676.8,6238676.8,Positive = Debit balance; Negative = Credit balance
+2026,4299999,รวมรายได้อื่นๆ,Revenue,รายได้,Other Revenue,รายได้อื่นๆ,False,True,4200000,4299999,-214891.79,214891.79,Positive = Debit balance; Negative = Credit balance
+2011,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-277687604.87,277687604.87,Positive = Debit balance; Negative = Credit balance
+2012,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-310508937.04,310508937.04,Positive = Debit balance; Negative = Credit balance
+2013,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-249781272.37,249781272.37,Positive = Debit balance; Negative = Credit balance
+2014,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-253433888.25,253433888.25,Positive = Debit balance; Negative = Credit balance
+2015,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-243596126.39,243596126.39,Positive = Debit balance; Negative = Credit balance
+2016,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-272099892.11,272099892.11,Positive = Debit balance; Negative = Credit balance
+2017,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-197262234.03,197262234.03,Positive = Debit balance; Negative = Credit balance
+2018,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-215290006.16,215290006.16,Positive = Debit balance; Negative = Credit balance
+2019,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-196967188.53,196967188.53,Positive = Debit balance; Negative = Credit balance
+2020,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-169822409.65,169822409.65,Positive = Debit balance; Negative = Credit balance
+2021,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-184732856.54,184732856.54,Positive = Debit balance; Negative = Credit balance
+2022,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-220465957.79,220465957.79,Positive = Debit balance; Negative = Credit balance
+2023,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-232464029.53,232464029.53,Positive = Debit balance; Negative = Credit balance
+2024,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-212001871.66,212001871.66,Positive = Debit balance; Negative = Credit balance
+2025,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-239219957.65,239219957.65,Positive = Debit balance; Negative = Credit balance
+2026,4999999,รวมรายได้,Revenue,รายได้,Total Revenue,รวมรายได้,True,False,4000000,4999999,-61939751.35,61939751.35,Positive = Debit balance; Negative = Credit balance
+2011,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,185728310.02,185728310.02,Positive = Debit balance; Negative = Credit balance
+2012,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,212836309.29,212836309.29,Positive = Debit balance; Negative = Credit balance
+2013,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,172385335.26,172385335.26,Positive = Debit balance; Negative = Credit balance
+2014,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,179048501.67,179048501.67,Positive = Debit balance; Negative = Credit balance
+2015,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,173387442.94,173387442.94,Positive = Debit balance; Negative = Credit balance
+2016,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,192087389.64,192087389.64,Positive = Debit balance; Negative = Credit balance
+2017,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,140859927.03,140859927.03,Positive = Debit balance; Negative = Credit balance
+2018,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,146486233.72,146486233.72,Positive = Debit balance; Negative = Credit balance
+2019,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,137606409.01,137606409.01,Positive = Debit balance; Negative = Credit balance
+2020,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,117076524.84,117076524.84,Positive = Debit balance; Negative = Credit balance
+2021,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,126131900.65,126131900.65,Positive = Debit balance; Negative = Credit balance
+2022,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,146556382.75,146556382.75,Positive = Debit balance; Negative = Credit balance
+2023,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,158289733.91,158289733.91,Positive = Debit balance; Negative = Credit balance
+2024,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,149972391.68,149972391.68,Positive = Debit balance; Negative = Credit balance
+2025,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,157291698.4,157291698.4,Positive = Debit balance; Negative = Credit balance
+2026,5119999,รวมต้นทุนขายสินค้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5110000,5119999,41596963.43,41596963.43,Positive = Debit balance; Negative = Credit balance
+2011,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3342984.0,3342984.0,Positive = Debit balance; Negative = Credit balance
+2012,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3873035.0,3873035.0,Positive = Debit balance; Negative = Credit balance
+2013,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,4130802.0,4130802.0,Positive = Debit balance; Negative = Credit balance
+2014,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3469159.0,3469159.0,Positive = Debit balance; Negative = Credit balance
+2015,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3834791.0,3834791.0,Positive = Debit balance; Negative = Credit balance
+2016,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3965747.0,3965747.0,Positive = Debit balance; Negative = Credit balance
+2017,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3809071.0,3809071.0,Positive = Debit balance; Negative = Credit balance
+2018,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3830763.5,3830763.5,Positive = Debit balance; Negative = Credit balance
+2019,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3697871.0,3697871.0,Positive = Debit balance; Negative = Credit balance
+2020,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3613093.0,3613093.0,Positive = Debit balance; Negative = Credit balance
+2021,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3613321.8,3613321.8,Positive = Debit balance; Negative = Credit balance
+2022,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3884503.5,3884503.5,Positive = Debit balance; Negative = Credit balance
+2023,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,4295638.11,4295638.11,Positive = Debit balance; Negative = Credit balance
+2024,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,4160932.33,4160932.33,Positive = Debit balance; Negative = Credit balance
+2025,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,3743446.33,3743446.33,Positive = Debit balance; Negative = Credit balance
+2026,5129999,รวมค่าใช้จ่ายนำเข้า,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,False,False,5120000,5129999,1009413.9,1009413.9,Positive = Debit balance; Negative = Credit balance
+2011,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,189071294.02,189071294.02,Positive = Debit balance; Negative = Credit balance
+2012,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,216709344.29,216709344.29,Positive = Debit balance; Negative = Credit balance
+2013,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,176516137.26,176516137.26,Positive = Debit balance; Negative = Credit balance
+2014,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,182517660.67,182517660.67,Positive = Debit balance; Negative = Credit balance
+2015,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,177222233.94,177222233.94,Positive = Debit balance; Negative = Credit balance
+2016,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,196053136.64,196053136.64,Positive = Debit balance; Negative = Credit balance
+2017,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,144668998.03,144668998.03,Positive = Debit balance; Negative = Credit balance
+2018,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,150316997.22,150316997.22,Positive = Debit balance; Negative = Credit balance
+2019,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,141304280.01,141304280.01,Positive = Debit balance; Negative = Credit balance
+2020,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,120689617.84,120689617.84,Positive = Debit balance; Negative = Credit balance
+2021,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,129745222.45,129745222.45,Positive = Debit balance; Negative = Credit balance
+2022,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,150440886.25,150440886.25,Positive = Debit balance; Negative = Credit balance
+2023,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,162585372.02,162585372.02,Positive = Debit balance; Negative = Credit balance
+2024,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,154133324.01,154133324.01,Positive = Debit balance; Negative = Credit balance
+2025,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,161035144.73,161035144.73,Positive = Debit balance; Negative = Credit balance
+2026,5199999,รวมต้นทุนขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Cost of Sales,ต้นทุนขาย,True,False,5100000,5199999,42606377.33,42606377.33,Positive = Debit balance; Negative = Credit balance
+2011,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,34738944.76,34738944.76,Positive = Debit balance; Negative = Credit balance
+2012,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,36859550.47,36859550.47,Positive = Debit balance; Negative = Credit balance
+2013,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,32628778.0,32628778.0,Positive = Debit balance; Negative = Credit balance
+2014,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,30710617.49,30710617.49,Positive = Debit balance; Negative = Credit balance
+2015,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,34942712.4,34942712.4,Positive = Debit balance; Negative = Credit balance
+2016,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,32340161.93,32340161.93,Positive = Debit balance; Negative = Credit balance
+2017,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,32105454.92,32105454.92,Positive = Debit balance; Negative = Credit balance
+2018,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,36273989.5,36273989.5,Positive = Debit balance; Negative = Credit balance
+2019,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,34549953.59,34549953.59,Positive = Debit balance; Negative = Credit balance
+2020,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,27051379.99,27051379.99,Positive = Debit balance; Negative = Credit balance
+2021,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,23021901.72,23021901.72,Positive = Debit balance; Negative = Credit balance
+2022,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,24404601.19,24404601.19,Positive = Debit balance; Negative = Credit balance
+2023,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,30111779.69,30111779.69,Positive = Debit balance; Negative = Credit balance
+2024,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,28906715.87,28906715.87,Positive = Debit balance; Negative = Credit balance
+2025,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,23665052.46,23665052.46,Positive = Debit balance; Negative = Credit balance
+2026,5219999,รวมค่าใช้จ่ายในการขาย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5210000,5219999,5734791.73,5734791.73,Positive = Debit balance; Negative = Credit balance
+2011,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,33141973.72,33141973.72,Positive = Debit balance; Negative = Credit balance
+2012,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,38715474.9,38715474.9,Positive = Debit balance; Negative = Credit balance
+2013,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,40001554.57,40001554.57,Positive = Debit balance; Negative = Credit balance
+2014,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,44449058.26,44449058.26,Positive = Debit balance; Negative = Credit balance
+2015,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,38791997.12,38791997.12,Positive = Debit balance; Negative = Credit balance
+2016,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,41704851.92,41704851.92,Positive = Debit balance; Negative = Credit balance
+2017,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,38558253.65,38558253.65,Positive = Debit balance; Negative = Credit balance
+2018,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,33538535.75,33538535.75,Positive = Debit balance; Negative = Credit balance
+2019,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,33247277.58,33247277.58,Positive = Debit balance; Negative = Credit balance
+2020,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,30073744.37,30073744.37,Positive = Debit balance; Negative = Credit balance
+2021,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,30258629.72,30258629.72,Positive = Debit balance; Negative = Credit balance
+2022,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,30952560.62,30952560.62,Positive = Debit balance; Negative = Credit balance
+2023,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,30083149.74,30083149.74,Positive = Debit balance; Negative = Credit balance
+2024,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,32891600.7,32891600.7,Positive = Debit balance; Negative = Credit balance
+2025,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,33734938.77,33734938.77,Positive = Debit balance; Negative = Credit balance
+2026,5229999,รวมค่าใช้จ่ายในการดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,False,False,5220000,5229999,6552958.74,6552958.74,Positive = Debit balance; Negative = Credit balance
+2011,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,67880918.48,67880918.48,Positive = Debit balance; Negative = Credit balance
+2012,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,75575025.37,75575025.37,Positive = Debit balance; Negative = Credit balance
+2013,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,72630332.57,72630332.57,Positive = Debit balance; Negative = Credit balance
+2014,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,75159675.75,75159675.75,Positive = Debit balance; Negative = Credit balance
+2015,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,73734709.52,73734709.52,Positive = Debit balance; Negative = Credit balance
+2016,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,74045013.85,74045013.85,Positive = Debit balance; Negative = Credit balance
+2017,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,70663708.57,70663708.57,Positive = Debit balance; Negative = Credit balance
+2018,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,69812525.25,69812525.25,Positive = Debit balance; Negative = Credit balance
+2019,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,67797231.17,67797231.17,Positive = Debit balance; Negative = Credit balance
+2020,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,57125124.36,57125124.36,Positive = Debit balance; Negative = Credit balance
+2021,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,53280531.44,53280531.44,Positive = Debit balance; Negative = Credit balance
+2022,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,55357161.81,55357161.81,Positive = Debit balance; Negative = Credit balance
+2023,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,60194929.43,60194929.43,Positive = Debit balance; Negative = Credit balance
+2024,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,61798316.57,61798316.57,Positive = Debit balance; Negative = Credit balance
+2025,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,57399991.23,57399991.23,Positive = Debit balance; Negative = Credit balance
+2026,5299999,รวมค่าใช้จ่ายในการขาย และดำเนินงาน,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Operating Expenses,ค่าใช้จ่ายดำเนินงาน,True,False,5200000,5299999,12287750.47,12287750.47,Positive = Debit balance; Negative = Credit balance
+2011,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,256952212.5,256952212.5,Positive = Debit balance; Negative = Credit balance
+2012,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,292284369.66,292284369.66,Positive = Debit balance; Negative = Credit balance
+2013,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,249146469.83,249146469.83,Positive = Debit balance; Negative = Credit balance
+2014,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,257677336.42,257677336.42,Positive = Debit balance; Negative = Credit balance
+2015,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,250956943.46,250956943.46,Positive = Debit balance; Negative = Credit balance
+2016,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,270098150.49,270098150.49,Positive = Debit balance; Negative = Credit balance
+2017,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,215332706.6,215332706.6,Positive = Debit balance; Negative = Credit balance
+2018,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,220129522.47,220129522.47,Positive = Debit balance; Negative = Credit balance
+2019,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,209101511.18,209101511.18,Positive = Debit balance; Negative = Credit balance
+2020,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,177814742.2,177814742.2,Positive = Debit balance; Negative = Credit balance
+2021,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,183025753.89,183025753.89,Positive = Debit balance; Negative = Credit balance
+2022,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,205798048.06,205798048.06,Positive = Debit balance; Negative = Credit balance
+2023,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,222780301.45,222780301.45,Positive = Debit balance; Negative = Credit balance
+2024,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,215931640.58,215931640.58,Positive = Debit balance; Negative = Credit balance
+2025,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,218435135.96,218435135.96,Positive = Debit balance; Negative = Credit balance
+2026,5999999,ต้นทุนขายและค่าใช้จ่าย,Cost & Expenses,ต้นทุนและค่าใช้จ่าย,Total Cost & Expenses,รวมต้นทุนและค่าใช้จ่าย,True,False,5000000,5999999,54894127.8,54894127.8,Positive = Debit balance; Negative = Credit balance
